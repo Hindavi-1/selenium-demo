@@ -15,7 +15,8 @@ public class TestDemo {
 
         // Open local HTML file
         //driver.get("M:\selenium-demo\addition.html");
-	driver.get("file:///M:/selenium-demo/addition.html");
+	String path = System.getProperty("user.dir") + "/src/test/resources/addition.html";
+driver.get("file:///" + path);
 
         // Enter values
         driver.findElement(By.id("num1")).sendKeys("5");
